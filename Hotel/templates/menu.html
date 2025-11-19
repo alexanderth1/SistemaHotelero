@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1 class="mb-4">Panel Principal</h1>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card p-4 text-center">
+            <h3 class="mb-3">🛏️ Habitaciones</h3>
+            <a href="{% url 'habitacion_list' %}" class="btn btn-primary">
+                Gestionar
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
